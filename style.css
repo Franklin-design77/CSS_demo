@@ -1,0 +1,66 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+nav{
+    background-color: black;
+    color: aliceblue;
+    padding: 20px;
+    
+}
+h1,ul,li{
+    display: inline;
+}
+hi,ul{
+    margin-left: 60%;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+input{
+    width: 60%;
+    padding: 15px;
+}
+.SearchBar{
+    padding:50px ;
+    text-align: center;
+}
+.box{
+    display: inline-block;
+    border: 2px solid black;
+    width: 220px;
+}
+
+.Product{
+    text-align: center;
+}
+.h:hover{
+    background-color: black;
+    color: aliceblue;
+}
+.About{
+    padding: 50px;
+    text-align: center
+    
+   
+}
+.black{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+}
+.list{
+    margin-right: 150px;
+}
+.grey{
+
+    padding: 40px;
+    color: grey;
+    font-size:13px;
+}
+
